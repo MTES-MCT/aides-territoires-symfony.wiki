@@ -53,7 +53,7 @@ La mise en place d'un processus automatique d'import de données depuis une sour
 
 En fonction du mode de publication mis en place par un apporteur donnée, le traitement décrit plus haut donnera un résultat plus ou moins qualitatif.
 
-https://github.com/MTES-MCT/aides-territoires/wiki/Mod%C3%A8le-de-maturit%C3%A9-de-la-mise-%C3%A0-disposition-de-donn%C3%A9es
+https://github.com/MTES-MCT/aides-territoires-symfony/wiki/Mod%C3%A8le-de-maturit%C3%A9-de-la-mise-%C3%A0-disposition-de-donn%C3%A9es
 
 ## Problèmes rencontrées, solutions apportées
 
@@ -86,7 +86,7 @@ Beaucoup de sources de données contiennent du texte présentant plusieurs probl
  - présence de scripts js embarqués directement dans le html
  - présence de balises html non-standard, obsolètes ou qui casseraient notre propre mise en page
 
-Pour contourner ces problèmes, tous les contenus textuels importés passent systématiquement dans [une « moulinette de nettoyage »](https://github.com/MTES-MCT/aides-territoires/blob/master/src/dataproviders/utils.py).
+Pour contourner ces problèmes, tous les contenus textuels importés passent systématiquement dans [une « moulinette de nettoyage »]
 
 ### Données incomplètes
 
@@ -105,16 +105,3 @@ Les données sont très souvent proposées sous une forme non structurée, par e
 ### Incohérence entre notre modèle et les données existantes
 
 Il est rare que notre modèle de données corresponde exactement aux données proposées par les apporteurs. Pour obtenir une correspondance, une action manuelle est souvent nécessaire.
-
-### Scraping de données
-
-Quand les données ne sont pas mises à disposition par l'éditeur dans un format réutilisable (api, json, xml, etc.), notre dernier recours est d'utiliser le *scraping* qui consiste à créer un script qui navigue sur le site Web de l'éditeur pour en extraire les données.
-
-Pour faciliter le développement, nous nous basons sur la [librairie Scrapy](https://scrapy.org/).
-
-Le scraping de données ouvre la porte à toute une nouvelle série de challenges technique.
-
-Le scraper peut-être vu comme un navigateur automatisé *sans javascript*. Beaucoup de sites d'éditeur sont mal conçus ou dysfonctionnels et ne fonctionne pas sans javascript (e.g pagination en ajax).
-
-Certains sites utilisent des scripts de protection des adresses email qui obfusquent les adresses de contact.
-
