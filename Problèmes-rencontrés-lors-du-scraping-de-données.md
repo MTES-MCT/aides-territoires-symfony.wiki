@@ -59,7 +59,7 @@ https://github.com/MTES-MCT/aides-territoires-symfony/wiki/Mod%C3%A8le-de-maturi
 
 ### Diversité des sources de données
 
-Chaque source de données doit être traitée indépendamment. Néanmoins, de nombreux traitements peuvent être mutualisés. Ainsi, [un modèle générique de pipeline a été créé](https://github.com/MTES-MCT/aides-territoires/blob/master/src/dataproviders/management/commands/base.py), qu'il suffit de surcharger pour chaque nouvelle source de données.
+Chaque source de données doit être traitée indépendamment. Néanmoins, de nombreux traitements peuvent être mutualisés. Ainsi, [un modèle générique de pipeline a été créé](https://github.com/MTES-MCT/aides-territoires-symfony/blob/main/src/Command/ImportFlux/ImportFluxCommand.php), qu'il suffit de surcharger pour chaque nouvelle source de données.
 
 ### Absence d'identifiant des aides
 
