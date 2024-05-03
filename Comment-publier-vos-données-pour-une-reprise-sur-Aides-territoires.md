@@ -12,7 +12,7 @@ Les données présentées sur le site Aides Territoires proviennent de plusieur
 
 ### 1. Saisir manuellement les données
 
-Les porteurs d'aides qui souhaitent référencer manuellement leurs dispositifs doivent se créer un compte sur Aides-territoires et saisir les champs du formulaire en ligne : https://aides-territoires.beta.gouv.fr/aides/publier/
+Les porteurs d'aides qui souhaitent référencer manuellement leurs dispositifs doivent se créer un compte sur Aides-territoires et saisir les champs du formulaire en ligne : https://aides-territoires.beta.gouv.fr/comptes/aides/publier/
 
 
 ### 2. Importer les données via un fichier json ou xml
