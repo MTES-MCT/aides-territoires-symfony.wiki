@@ -35,11 +35,11 @@ Par conséquent, plus le modèle de données que vous mettrez à disposition se 
 
 - **Nous contacter pour obtenir un exemple de fichier correspondant au mieux à notre modèle de données actuel : aides-territoires@beta.gouv.fr**
 
-- Plus de détails concernant la présentation des données sont disponibles sur cette page : [Format des données publiées sur Aides territoires](https://github.com/MTES-MCT/aides-territoires/wiki/Format-des-donn%C3%A9es-publi%C3%A9es-sur-Aides-territoires)
+- Plus de détails concernant la présentation des données sont disponibles sur cette page : [Format des données publiées sur Aides territoires](https://github.com/MTES-MCT/aides-territoires-symfony/wiki/Format-des-donn%C3%A9es-publi%C3%A9es-sur-Aides-territoires)
 
-- Nous avons [compilé une *checklist* de points à vérifier](https://github.com/MTES-MCT/aides-territoires/wiki/Mod%C3%A8le-de-maturit%C3%A9-de-la-mise-%C3%A0-disposition-de-donn%C3%A9es) pour vous aider à vérifier la qualité de publication de vos données.
+- Nous avons [compilé une *checklist* de points à vérifier](https://github.com/MTES-MCT/aides-territoires-symfony/wiki/Mod%C3%A8le-de-maturit%C3%A9-de-la-mise-%C3%A0-disposition-de-donn%C3%A9es) pour vous aider à vérifier la qualité de publication de vos données.
 
-- Nous avons également [référencé des erreurs courantes](https://github.com/MTES-MCT/aides-territoires/wiki/Probl%C3%A8mes-rencontr%C3%A9s-lors-du-scraping-de-donn%C3%A9es), les mesures que nous sommes obligés de prendre pour les contourner, et la manière dont cela impacte la donnée publiée sur Aides-territoires.
+- Nous avons également [référencé des erreurs courantes](https://github.com/MTES-MCT/aides-territoires-symfony/wiki/Probl%C3%A8mes-rencontr%C3%A9s-lors-du-scraping-de-donn%C3%A9es), les mesures que nous sommes obligés de prendre pour les contourner, et la manière dont cela impacte la donnée publiée sur Aides-territoires.
 
 
 ### 3. Utiliser l'API de publication Aides-territoires
